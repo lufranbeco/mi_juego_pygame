@@ -38,6 +38,7 @@ def div():
     res = num1 / num2
     print(f"El resultado de {num1}/{num2} es: {res}")
 
+# Saludo de bienvenida y menú de opciones
 print("\n\nBienvenido a la calculadora. ¿Qué operación desea realizar?: \n\n1. Sumar(+).\n2. Restar(-).\n3. Multiplicar(*).\n4. Dividir(/)\n")
 
 while True:
